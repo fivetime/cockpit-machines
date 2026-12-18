@@ -760,6 +760,14 @@ export function bridgeHasVlanFiltering(name: string): boolean {
     return appState.nodeInterfaces.some(iface => iface.name === name && !!iface.vlanFiltering);
 }
 
+/**
+ * Whether libvirt accepts <vlan> in networks that use a standard Linux bridge.
+ * Older versions only support it for Open vSwitch and SR-IOV and refuse to define the network.
+ */
+export function supportsBridgeVlans(): boolean {
+    return appState.libvirtVersion >= 11000000;
+}
+
 export function getDefaultVolumeFormat(pool: StoragePool): optString {
     // For the valid volume format types for different pool types see https://libvirt.org/storage.html
     if (['disk'].indexOf(pool.type) > -1)

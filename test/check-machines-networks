@@ -621,6 +621,16 @@ class TestMachinesNetworks(machineslib.VirtualMachinesCase):
             activate=True,
         ).execute()
 
+        # libvirt supports VLANs on standard Linux bridges since 11.0; the option is hidden for older versions
+        if m.image == "rhel-8-10":
+            b.click("#create-network")
+            b.set_val("#create-network-forward-mode", "bridge")
+            b.select_from_dropdown("#create-network-bridge", "br2")
+            b.wait_not_present("#create-network-vlan")
+            b.click(".pf-v6-c-modal-box__footer button:contains(Cancel)")
+            b.wait_not_present("#create-network-dialog")
+            return
+
         # VLAN tagging needs a bridge with VLAN filtering; br1 has none, so the checkbox is disabled
         b.click("#create-network")
         b.set_val("#create-network-forward-mode", "bridge")

@@ -24,7 +24,8 @@ import { FormHelper } from 'cockpit-components-form-helper.jsx';
 import { ModalError } from 'cockpit-components-inline-notification.jsx';
 import { networkCreate } from '../../libvirtApi/network.js';
 import {
-    isEmpty, LIBVIRT_SYSTEM_CONNECTION, rephraseUI, bridgeHasVlanFiltering, getNetworkBridges, getNetworkDevices
+    isEmpty, LIBVIRT_SYSTEM_CONNECTION, rephraseUI, bridgeHasVlanFiltering, getNetworkBridges, getNetworkDevices,
+    supportsBridgeVlans
 } from '../../helpers.js';
 import * as utils from './utils';
 import cockpit from 'cockpit';
@@ -647,9 +648,10 @@ class CreateNetworkModal extends React.Component<CreateNetworkModalProps, Create
                     <NetworkBridgeRow dialogValues={this.state}
                                       onValueChanged={this.onValueChanged}
                                       validationFailed={validationFailed} />
+                    { supportsBridgeVlans() &&
                     <NetworkVlanRow dialogValues={this.state}
                                     onValueChanged={this.onValueChanged}
-                                    validationFailed={validationFailed} />
+                                    validationFailed={validationFailed} /> }
                 </> }
 
                 { (this.state.forwardMode !== "vepa" && this.state.forwardMode !== "bridge") &&
