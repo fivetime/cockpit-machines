@@ -394,10 +394,6 @@ msgstr "Dünnzuweisung beibehalten, falls unterstützt"
 msgid "Full allocation may require the entire virtual disk capacity."
 msgstr "Die vollständige Zuweisung kann die gesamte Kapazität der virtuellen Festplatte beanspruchen."
 
-#: src/components/vm/vmCloneDialog.tsx:115
-msgid "$0: $1 allocated of $2"
-msgstr "$0: $1 von $2 zugewiesen"
-
 #: src/components/vm/vmActions.tsx:392 src/components/vm/vmCloneDialog.tsx:108
 msgid "Clone"
 msgstr "Klonen"

@@ -377,10 +377,6 @@ msgstr "Destekleniyorsa seyrek ayırmayı koru"
 msgid "Full allocation may require the entire virtual disk capacity."
 msgstr "Tam ayırma, sanal diskin tüm kapasitesini gerektirebilir."
 
-#: src/components/vm/vmCloneDialog.tsx:115
-msgid "$0: $1 allocated of $2"
-msgstr "$0: $2 alanın $1 kadarı ayrıldı"
-
 #: src/components/vm/vmActions.tsx:392 src/components/vm/vmCloneDialog.tsx:108
 msgid "Clone"
 msgstr "Kopya"

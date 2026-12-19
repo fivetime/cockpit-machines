@@ -389,10 +389,6 @@ msgstr "Conserver l’allocation dynamique si elle est prise en charge"
 msgid "Full allocation may require the entire virtual disk capacity."
 msgstr "L’allocation complète peut nécessiter toute la capacité du disque virtuel."
 
-#: src/components/vm/vmCloneDialog.tsx:115
-msgid "$0: $1 allocated of $2"
-msgstr "$0 : $1 alloués sur $2"
-
 #: src/components/vm/vmActions.tsx:392 src/components/vm/vmCloneDialog.tsx:108
 msgid "Clone"
 msgstr "Clone"

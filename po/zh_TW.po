@@ -378,10 +378,6 @@ msgstr "儲存後端支援時保留稀疏配置"
 msgid "Full allocation may require the entire virtual disk capacity."
 msgstr "完整配置可能會佔用虛擬磁碟的全部容量。"
 
-#: src/components/vm/vmCloneDialog.tsx:115
-msgid "$0: $1 allocated of $2"
-msgstr "$0：已配置 $1，總容量 $2"
-
 #: src/components/vm/vmActions.tsx:392 src/components/vm/vmCloneDialog.tsx:108
 msgid "Clone"
 msgstr "複製"

@@ -382,10 +382,6 @@ msgstr "Сохранять разреженные файлы, если подд�
 msgid "Full allocation may require the entire virtual disk capacity."
 msgstr "Для полного выделения места может потребоваться весь объём виртуального диска."
 
-#: src/components/vm/vmCloneDialog.tsx:115
-msgid "$0: $1 allocated of $2"
-msgstr "$0: выделено $1 из $2"
-
 #: src/components/vm/vmActions.tsx:392 src/components/vm/vmCloneDialog.tsx:108
 msgid "Clone"
 msgstr "Клонировать"
