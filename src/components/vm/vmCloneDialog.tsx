@@ -35,7 +35,7 @@ interface DialogError {
 
 export const CloneDialog = ({ vm }: { vm: VM }) => {
     const { name, connectionName } = vm;
-    const disks = Object.values(vm.disks).filter(disk => disk.device === "disk" && !disk.readonly && !disk.shareable);
+    const hasDisks = Object.values(vm.disks).some(disk => disk.device === "disk" && !disk.readonly && !disk.shareable);
     const [sparse, setSparse] = useState(true);
     const Dialogs = useDialogs();
     const [newVmName, setNewVmName] = useState(name + '-clone');
@@ -65,7 +65,7 @@ export const CloneDialog = ({ vm }: { vm: VM }) => {
                 "--original", name, "--name", newVmName,
                 "--auto-clone",
                 // virt-clone requests sparse allocation by default; there is no --sparse flag.
-                ...(sparse || !disks.length ? [] : ["--nonsparse"])
+                ...(hasDisks && !sparse ? ["--nonsparse"] : [])
             ],
             {
                 pty: true,
@@ -98,7 +98,7 @@ export const CloneDialog = ({ vm }: { vm: VM }) => {
                                    onChange={(_, value) => setNewVmName(value)} />
                         <FormHelper helperTextInvalid={validationFailed.name} />
                     </FormGroup>
-                    {disks.length > 0 && (
+                    {hasDisks && (
                         <FormGroup label={_("Disk allocation")} fieldId="clone-sparse">
                             <Checkbox id="clone-sparse"
                                       label={_("Preserve sparse allocation when supported")}
@@ -106,18 +106,6 @@ export const CloneDialog = ({ vm }: { vm: VM }) => {
                                       isChecked={sparse}
                                       isDisabled={inProgress}
                                       onChange={(_, checked) => setSparse(checked)} />
-                            {disks.map(({ target }) => {
-                                const stats = vm.disksStats?.[target];
-                                if (!stats?.capacity || stats.allocation == null)
-                                    return null;
-                                return (
-                                    <div key={target}>
-                                        {cockpit.format(_("$0: $1 allocated of $2"), target,
-                                                        cockpit.format_bytes(stats.allocation, { base2: true }),
-                                                        cockpit.format_bytes(stats.capacity, { base2: true }))}
-                                    </div>
-                                );
-                            })}
                         </FormGroup>
                     )}
                 </Form>

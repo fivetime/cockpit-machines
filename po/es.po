@@ -392,10 +392,6 @@ msgstr "Conservar la asignación dispersa si es compatible"
 msgid "Full allocation may require the entire virtual disk capacity."
 msgstr "La asignación completa puede requerir toda la capacidad del disco virtual."
 
-#: src/components/vm/vmCloneDialog.tsx:115
-msgid "$0: $1 allocated of $2"
-msgstr "$0: se han asignado $1 de $2"
-
 #: src/components/vm/vmActions.tsx:392 src/components/vm/vmCloneDialog.tsx:108
 msgid "Clone"
 msgstr "Clonar"

@@ -379,10 +379,6 @@ msgstr "ຮັກສາການຈັດສັນແບບບາງໄວ້ຖ
 msgid "Full allocation may require the entire virtual disk capacity."
 msgstr "ການຈັດສັນແບບເຕັມອາດຕ້ອງໃຊ້ຄວາມຈຸທັງໝົດຂອງດິສກ໌ສະເໝືອນ."
 
-#: src/components/vm/vmCloneDialog.tsx:115
-msgid "$0: $1 allocated of $2"
-msgstr "$0: ຈັດສັນແລ້ວ $1 ຈາກ $2"
-
 #: src/components/vm/vmActions.tsx:392 src/components/vm/vmCloneDialog.tsx:108
 msgid "Clone"
 msgstr "ໂຄລນ (Clone)"
