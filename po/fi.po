@@ -362,6 +362,22 @@ msgstr "Suorita"
 msgid "Install"
 msgstr "Asennus"
 
+#: src/components/vm/vmCloneDialog.tsx:102
+msgid "Disk allocation"
+msgstr "Levytilan varaus"
+
+#: src/components/vm/vmCloneDialog.tsx:104
+msgid "Preserve sparse allocation when supported"
+msgstr "Säilytä harva varaus, jos sitä tuetaan"
+
+#: src/components/vm/vmCloneDialog.tsx:105
+msgid "Full allocation may require the entire virtual disk capacity."
+msgstr "Täysi varaus voi vaatia virtuaalilevyn koko kapasiteetin."
+
+#: src/components/vm/vmCloneDialog.tsx:115
+msgid "$0: $1 allocated of $2"
+msgstr "$0: varattu $1 / $2"
+
 #: src/components/vm/vmActions.tsx:392 src/components/vm/vmCloneDialog.tsx:108
 msgid "Clone"
 msgstr "Kloonaa"

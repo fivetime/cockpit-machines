@@ -362,6 +362,22 @@ msgstr "Palaist"
 msgid "Install"
 msgstr "Instalēt"
 
+#: src/components/vm/vmCloneDialog.tsx:102
+msgid "Disk allocation"
+msgstr "Diska vietas piešķiršana"
+
+#: src/components/vm/vmCloneDialog.tsx:104
+msgid "Preserve sparse allocation when supported"
+msgstr "Saglabāt retināto piešķiršanu, ja tā tiek atbalstīta"
+
+#: src/components/vm/vmCloneDialog.tsx:105
+msgid "Full allocation may require the entire virtual disk capacity."
+msgstr "Pilnai piešķiršanai var būt nepieciešama visa virtuālā diska ietilpība."
+
+#: src/components/vm/vmCloneDialog.tsx:115
+msgid "$0: $1 allocated of $2"
+msgstr "$0: piešķirts $1 no $2"
+
 #: src/components/vm/vmActions.tsx:392 src/components/vm/vmCloneDialog.tsx:108
 msgid "Clone"
 msgstr "Klonēt"

@@ -362,6 +362,22 @@ msgstr "გაშვება"
 msgid "Install"
 msgstr "დაყენება"
 
+#: src/components/vm/vmCloneDialog.tsx:102
+msgid "Disk allocation"
+msgstr "დისკის სივრცის გამოყოფა"
+
+#: src/components/vm/vmCloneDialog.tsx:104
+msgid "Preserve sparse allocation when supported"
+msgstr "შესაძლებლობის შემთხვევაში შენარჩუნდეს სივრცის მეჩხერი გამოყოფა"
+
+#: src/components/vm/vmCloneDialog.tsx:105
+msgid "Full allocation may require the entire virtual disk capacity."
+msgstr "სივრცის სრულად გამოყოფას შეიძლება ვირტუალური დისკის მთელი მოცულობა დასჭირდეს."
+
+#: src/components/vm/vmCloneDialog.tsx:115
+msgid "$0: $1 allocated of $2"
+msgstr "$0: გამოყოფილია $1 სულ $2-დან"
+
 #: src/components/vm/vmActions.tsx:392 src/components/vm/vmCloneDialog.tsx:108
 msgid "Clone"
 msgstr "კლონი"

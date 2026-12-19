@@ -399,6 +399,22 @@ msgstr "Spustit"
 msgid "Install"
 msgstr "Nainstalovat"
 
+#: src/components/vm/vmCloneDialog.tsx:102
+msgid "Disk allocation"
+msgstr "Přidělení místa na disku"
+
+#: src/components/vm/vmCloneDialog.tsx:104
+msgid "Preserve sparse allocation when supported"
+msgstr "Zachovat řídkou alokaci, pokud je podporována"
+
+#: src/components/vm/vmCloneDialog.tsx:105
+msgid "Full allocation may require the entire virtual disk capacity."
+msgstr "Úplná alokace může vyžadovat celou kapacitu virtuálního disku."
+
+#: src/components/vm/vmCloneDialog.tsx:115
+msgid "$0: $1 allocated of $2"
+msgstr "$0: přiděleno $1 z $2"
+
 #: src/components/vm/vmActions.tsx:392 src/components/vm/vmCloneDialog.tsx:108
 msgid "Clone"
 msgstr "Klonovat"
