@@ -370,6 +370,22 @@ msgstr "Запуск"
 msgid "Install"
 msgstr "Установить"
 
+#: src/components/vm/vmCloneDialog.tsx:102
+msgid "Disk allocation"
+msgstr "Выделение места на диске"
+
+#: src/components/vm/vmCloneDialog.tsx:104
+msgid "Preserve sparse allocation when supported"
+msgstr "Сохранять разреженные файлы, если поддерживается"
+
+#: src/components/vm/vmCloneDialog.tsx:105
+msgid "Full allocation may require the entire virtual disk capacity."
+msgstr "Для полного выделения места может потребоваться весь объём виртуального диска."
+
+#: src/components/vm/vmCloneDialog.tsx:115
+msgid "$0: $1 allocated of $2"
+msgstr "$0: выделено $1 из $2"
+
 #: src/components/vm/vmActions.tsx:392 src/components/vm/vmCloneDialog.tsx:108
 msgid "Clone"
 msgstr "Клонировать"

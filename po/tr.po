@@ -365,6 +365,22 @@ msgstr "Çalıştır"
 msgid "Install"
 msgstr "Yükle"
 
+#: src/components/vm/vmCloneDialog.tsx:102
+msgid "Disk allocation"
+msgstr "Disk alanı ayırma"
+
+#: src/components/vm/vmCloneDialog.tsx:104
+msgid "Preserve sparse allocation when supported"
+msgstr "Destekleniyorsa seyrek ayırmayı koru"
+
+#: src/components/vm/vmCloneDialog.tsx:105
+msgid "Full allocation may require the entire virtual disk capacity."
+msgstr "Tam ayırma, sanal diskin tüm kapasitesini gerektirebilir."
+
+#: src/components/vm/vmCloneDialog.tsx:115
+msgid "$0: $1 allocated of $2"
+msgstr "$0: $2 alanın $1 kadarı ayrıldı"
+
 #: src/components/vm/vmActions.tsx:392 src/components/vm/vmCloneDialog.tsx:108
 msgid "Clone"
 msgstr "Kopya"

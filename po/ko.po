@@ -371,6 +371,22 @@ msgstr "실행"
 msgid "Install"
 msgstr "설치"
 
+#: src/components/vm/vmCloneDialog.tsx:102
+msgid "Disk allocation"
+msgstr "디스크 공간 할당"
+
+#: src/components/vm/vmCloneDialog.tsx:104
+msgid "Preserve sparse allocation when supported"
+msgstr "지원되는 경우 희소 할당 유지"
+
+#: src/components/vm/vmCloneDialog.tsx:105
+msgid "Full allocation may require the entire virtual disk capacity."
+msgstr "전체 할당에는 가상 디스크의 전체 용량이 필요할 수 있습니다."
+
+#: src/components/vm/vmCloneDialog.tsx:115
+msgid "$0: $1 allocated of $2"
+msgstr "$0: $2 중 $1 할당됨"
+
 #: src/components/vm/vmActions.tsx:392 src/components/vm/vmCloneDialog.tsx:108
 msgid "Clone"
 msgstr "복제"

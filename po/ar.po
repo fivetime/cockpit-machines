@@ -369,6 +369,22 @@ msgstr "شغِّل"
 msgid "Install"
 msgstr "تثبيت"
 
+#: src/components/vm/vmCloneDialog.tsx:102
+msgid "Disk allocation"
+msgstr "تخصيص مساحة القرص"
+
+#: src/components/vm/vmCloneDialog.tsx:104
+msgid "Preserve sparse allocation when supported"
+msgstr "الاحتفاظ بالتخصيص المتناثر عند توفر الدعم"
+
+#: src/components/vm/vmCloneDialog.tsx:105
+msgid "Full allocation may require the entire virtual disk capacity."
+msgstr "قد يتطلب التخصيص الكامل سعة القرص الافتراضي بأكملها."
+
+#: src/components/vm/vmCloneDialog.tsx:115
+msgid "$0: $1 allocated of $2"
+msgstr "$0: تم تخصيص $1 من أصل $2"
+
 #: src/components/vm/vmActions.tsx:392 src/components/vm/vmCloneDialog.tsx:108
 msgid "Clone"
 msgstr "استنساخ"
